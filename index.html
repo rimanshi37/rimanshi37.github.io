@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070b16">
+  <meta property="og:title" content="Rimanshi Baliya | Data Science & Curiosity"> 
+  <meta property="og:description" content="A curious mind, learning to decode complex things.">
+  <meta name="description" content="Rimanshi Baliya — MSc Data Science student exploring data, artificial intelligence, computer vision and the questions behind our universe.">
+  <title>Rimanshi Baliya | Data Science & Curiosity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="orb orb-one" aria-hidden="true"></div>
+  <div class="orb orb-two" aria-hidden="true"></div>
+
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#home" aria-label="Rimanshi Baliya home"><span class="brand-mark">R<span>.</span></span><span class="brand-name">RIMANSHI BALIYA</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav id="nav">
+      <a href="#about">About</a><a href="#work">Projects</a><a href="#journey">Journey</a><a href="#curiosity">Curiosity</a><a href="#contact" class="nav-contact">Let's connect <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="live-dot"></span> MSc DATA SCIENCE · RAJKOT, INDIA</div>
+        <p class="hero-kicker">A curious mind, learning to decode complex things.</p>
+        <h1>Hi, I'm <span class="gradient-text">Rimanshi.</span><br> I turn curiosity<br>into <em>code & questions.</em></h1>
+        <p class="hero-description">Exploring data science and intelligent systems today, while staying curious about the bigger questions — how the universe works, how the mind thinks, and why anything exists at all.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore my work <span>↘</span></a>
+          <a class="button button-quiet" href="https://github.com/rimanshi37" target="_blank" rel="noreferrer">GitHub profile <span>↗</span></a>
+        </div>
+        <div class="hero-meta"><span><i></i> Open to learning & collaboration</span><span class="meta-separator">/</span><span>Building one question at a time</span></div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="visual-frame">
+          <div class="frame-top"><span>FIELD NOTES / 01</span><span>IN PROGRESS</span></div>
+          <div class="portrait-wrap">
+            <!-- To add your photo: put it at assets/profile.jpg and replace the SVG below with:
+                 <img class="profile-photo" src="assets/profile.jpg" alt="Rimanshi Baliya"> -->
+           <img
+  class="profile-photo"
+  src="assets/profile.jpeg"
+  alt="Rimanshi Baliya"
+>
+          </div>
+          <div class="frame-bottom"><span>RIMANSHI BALIYA</span><span>21° N · IN</span></div>
+        </div>
+        <div class="floating-note note-top"><span class="note-icon">✳</span><span>Curiosity<br><b>is the compass.</b></span></div>
+        <div class="floating-note note-bottom"><span class="note-icon">⌘</span><span>Currently exploring<br><b>Data · AI · Science</b></span></div>
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+      </div>
+      <a class="scroll-cue" href="#about"><span class="scroll-line"></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section-shell intro-strip reveal" id="about">
+      <div class="section-label"><span>01 / ABOUT</span><span class="label-line"></span></div>
+      <div class="intro-grid">
+        <h2>Technology is a tool.<br><span class="muted">Understanding is the goal.</span></h2>
+        <div class="intro-text">
+          <p>I'm an MSc Data Science student at Marwadi University with a BCA background. My interests sit at the intersection of programming, data, artificial intelligence and scientific discovery.</p>
+          <p>I enjoy learning how systems work — from the logic behind an algorithm to the patterns hidden in data. Beyond technology, I'm drawn to astronomy, astrophysics, cosmology and the science of human consciousness.</p>
+          <a class="text-link" href="mailto:rimansi.baliya1@gmail.com">Say hello <span>↗</span></a>
+        </div>
+      </div>
+      <div class="stats-row">
+        <div class="stat"><strong>76.97<span>%</span></strong><small>BCA · FINAL SCORE</small></div>
+        <div class="stat"><strong>6,449</strong><small>NIMCET · 2026 RANK</small></div>
+        <div class="stat"><strong>03</strong><small>FEATURED PROJECTS</small></div>
+        <div class="stat"><strong>∞</strong><small>QUESTIONS TO EXPLORE</small></div>
+      </div>
+    </section>
+
+    <section class="section-shell work-section" id="work">
+      <div class="section-label"><span>02 / SELECTED WORK</span><span class="label-line"></span><span class="section-aside">THINGS I'VE BUILT</span></div>
+      <div class="section-heading">
+        <h2>From ideas<br>to <span class="gradient-text">implementations.</span></h2>
+        <p>A selection of academic and personal projects. Each one has been a step in understanding how software systems are designed and built.</p>
+      </div>
+
+      <div class="project-grid" id="projectGrid">
+        <article class="project-card project-featured reveal">
+          <div class="project-art art-framepulse">
+            <div class="scan-grid"></div><div class="scan-frame frame-one"></div><div class="scan-frame frame-two"></div>
+            <div class="scan-label">FRAME ANALYSIS <span>● LIVE CONCEPT</span></div>
+            <div class="scan-wave"></div>
+            <div class="art-caption">01 / COMPUTER VISION</div>
+          </div>
+          <div class="project-content">
+            <div class="project-topline"><span>AI · COMPUTER VISION</span><span>01</span></div>
+            <h3>FramePulse AI</h3>
+            <p>A video intelligence project exploring frame extraction and visual similarity analysis. The project uses OpenCV and SSIM (Structural Similarity Index) to compare frames and identify visual changes.</p>
+            <div class="tag-row"><span>Python</span><span>OpenCV</span><span>SSIM</span></div>
+            <a class="project-link" href="https://github.com/rimanshi37/FramePulseAI" target="_blank" rel="noreferrer">View repository <span>↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-art art-synapsoul">
+            <div class="synapse-node node-a"></div><div class="synapse-node node-b"></div><div class="synapse-node node-c"></div>
+            <div class="synapse-lines"></div><div class="mantra-card"><span>ॐ</span><small>PAUSE · REFLECT · GROW</small></div>
+            <div class="art-caption">02 / MINDFUL TECHNOLOGY</div>
+          </div>
+          <div class="project-content">
+            <div class="project-topline"><span>ANDROID · WELLNESS</span><span>02</span></div>
+            <h3>SynapSoul</h3>
+            <p>A mindful mantra app that connects mood logging, personalised reflections, private journaling and daily Vedic insights. Built as a collaborative BCA project.</p>
+            <div class="tag-row"><span>Java</span><span>XML</span><span>Firebase</span><span>Firestore</span></div>
+            <div class="project-actions">
+              <a class="project-link" href="https://github.com/rimanshi37/SynapSoul" target="_blank" rel="noreferrer">View repository <span>↗</span></a>
+              <a class="project-link secondary-link" href="assets/reports/synapsoul-project-report.pdf" target="_blank">Project report <span>↓</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-art art-commerce">
+            <div class="shop-window"><div class="shop-bar"></div><div class="shop-products"><i></i><i></i><i></i></div><div class="shop-lines"></div></div>
+            <div class="art-caption">03 / MOBILE APPLICATION</div>
+          </div>
+          <div class="project-content">
+            <div class="project-topline"><span>CROSS-PLATFORM · E-COMMERCE</span><span>03</span></div>
+            <h3>Flutter E-commerce App</h3>
+            <p>A feature-rich shopping application with authentication, product discovery, search and filters, cart, wishlist and address management. Uses BLoC for state management and Firebase services.</p>
+            <div class="tag-row"><span>Flutter</span><span>Dart</span><span>BLoC</span><span>Firebase</span><span>Hive</span></div>
+            <div class="project-actions">
+              <a class="project-link" href="https://github.com/rimanshi37/flutter-ecommerce-app" target="_blank" rel="noreferrer">View repository <span>↗</span></a>
+              <a class="project-link secondary-link" href="assets/reports/flutter-ecommerce-project-report.pdf" target="_blank">Project report <span>↓</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="work-footer"><span>MORE EXPERIMENTS & CODE</span><a class="text-link" href="https://github.com/rimanshi37" target="_blank" rel="noreferrer">Explore all repositories <span>↗</span></a></div>
+    </section>
+
+    <section class="section-shell skills-section">
+      <div class="section-label"><span>03 / TOOLKIT</span><span class="label-line"></span><span class="section-aside">ALWAYS LEARNING</span></div>
+      <div class="skills-layout">
+        <div><h2>Tools for<br><span class="muted">turning thought into work.</span></h2><p class="skills-note">A growing toolkit shaped by coursework, projects and hands-on practice. Not a claim of mastery — a snapshot of what I'm learning and using.</p></div>
+        <div class="skill-groups">
+          <div class="skill-group"><span class="skill-index">01</span><div><h3>Programming</h3><p>Python · C++ · Java · Dart</p></div><span class="skill-symbol">{ }</span></div>
+          <div class="skill-group"><span class="skill-index">02</span><div><h3>Data & AI</h3><p>Data Science foundations · AI concepts · OpenCV</p></div><span class="skill-symbol">⌁</span></div>
+          <div class="skill-group"><span class="skill-index">03</span><div><h3>Development</h3><p>Flutter · Laravel · PHP · HTML/CSS</p></div><span class="skill-symbol">⌘</span></div>
+          <div class="skill-group"><span class="skill-index">04</span><div><h3>Core concepts</h3><p>DSA · OOP · SQL · DBMS</p></div><span class="skill-symbol">∑</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell journey-section" id="journey">
+      <div class="section-label"><span>04 / THE JOURNEY</span><span class="label-line"></span><span class="section-aside">LEARNING IN MOTION</span></div>
+      <h2>Every step adds<br><span class="gradient-text">another perspective.</span></h2>
+      <div class="timeline">
+        <div class="timeline-item reveal"><div class="timeline-date">2026 — PRESENT</div><div class="timeline-dot"></div><div class="timeline-body"><span class="timeline-type">EDUCATION</span><h3>M.Sc. Data Science</h3><p>Marwadi University, Rajkot · Postgraduate study focused on building foundations in data science and related computing disciplines.</p></div></div>
+        <div class="timeline-item reveal"><div class="timeline-date">2025 — 2026</div><div class="timeline-dot"></div><div class="timeline-body"><span class="timeline-type">EDUCATION</span><h3>Bachelor of Computer Applications</h3><p>Veerayatan Institute of Computer Application & Business Administration, affiliated with K.S.K.V. Kachchh University · 76.97%.</p></div></div>
+        <div class="timeline-item reveal"><div class="timeline-date">15 NOV — 15 DEC 2025</div><div class="timeline-dot"></div><div class="timeline-body"><span class="timeline-type">INTERNSHIP</span><h3>Front-end Developer Intern</h3><p>Infinitie Technologies, Bhuj · One-month internship. Certificate issued 1 January 2026.</p><a class="inline-doc" href="assets/certificates/internship-certificate-infinitie-technologies.pdf" target="_blank">View internship certificate ↗</a></div></div>
+        <div class="timeline-item reveal"><div class="timeline-date">2026</div><div class="timeline-dot"></div><div class="timeline-body"><span class="timeline-type">EXAM</span><h3>NIMCET 2026</h3><p>Secured an All India rank of 6,449.</p></div></div>
+      </div>
+    </section>
+
+    <section class="section-shell recognition-section">
+      <div class="section-label"><span>05 / RECOGNITION</span><span class="label-line"></span></div>
+      <div class="recognition-card reveal">
+        <div class="recognition-icon">✳</div>
+        <div class="recognition-copy"><span class="timeline-type">PARTICIPATION · 21 OCTOBER 2026</span><h3>Logic League 1 — DSA Coding Test</h3><p>Participated in the Data Structures and Algorithms coding test organised by the Faculty of Computer Applications, Marwadi University.</p><a class="inline-doc" href="assets/certificates/logic-league-dsa-participation.pdf" target="_blank">View certificate ↗</a></div>
+        <div class="recognition-year">2026</div>
+      </div>
+    </section>
+
+    <section class="curiosity-section" id="curiosity">
+      <div class="curiosity-stars"></div>
+      <div class="section-shell curiosity-inner reveal">
+        <div class="section-label"><span>06 / BEYOND THE SCREEN</span><span class="label-line"></span></div>
+        <div class="curiosity-layout">
+          <div><div class="eyebrow"><span class="live-dot"></span> QUESTIONS THAT KEEP ME CURIOUS</div><h2>The universe is<br>the <span class="gradient-text">biggest open question.</span></h2></div>
+          <div class="curiosity-copy"><p>My long-term ambition reaches beyond building software. I want to contribute to the scientific effort to understand reality — to explore the universe, investigate why things exist, and learn how consciousness and the human mind work.</p><p>I'm especially fascinated by astronomy, astrophysics, cosmology and the science of the mind. Data and computation feel like powerful tools for asking better questions about these subjects.</p></div>
+        </div>
+        <div class="interest-list"><span>ASTRONOMY</span><span>ASTROPHYSICS</span><span>COSMOLOGY</span><span>HUMAN CONSCIOUSNESS</span><span>THE NATURE OF REALITY</span></div>
+      </div>
+    </section>
+
+    <section class="section-shell contact-section" id="contact">
+      <div class="section-label"><span>07 / CONTACT</span><span class="label-line"></span><span class="section-aside">THE NEXT CONVERSATION STARTS HERE</span></div>
+      <div class="contact-layout">
+        <div><div class="eyebrow"><span class="live-dot"></span> OPEN TO CONNECTIONS</div><h2>Have a question<br>or an <span class="gradient-text">interesting idea?</span></h2></div>
+        <div class="contact-copy"><p>I'm always glad to connect with people who enjoy learning, building and exploring ideas.</p><a class="email-link" href="mailto:rimansi.baliya1@gmail.com">rimansi.baliya1@gmail.com <span>↗</span></a><div class="social-links"><a href="https://www.linkedin.com/in/rimanshi-baliya-b7536b350/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/rimanshi37" target="_blank" rel="noreferrer">GitHub ↗</a></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section-shell"><a class="brand" href="#home"><span class="brand-mark">R<span>.</span></span><span class="brand-name">RIMANSHI BALIYA</span></a><span>MADE WITH CURIOSITY · © <span id="year"></span></span><a href="#home" class="back-top">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
